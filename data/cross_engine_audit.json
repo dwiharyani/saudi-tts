@@ -1,0 +1,18 @@
+{
+  "logical": 346,
+  "unique": 234,
+  "features": 88,
+  "reported_clip": 0,
+  "cost_header": 6679.0,
+  "cost_missing": 0,
+  "duration_new": 1354.08,
+  "generation_seconds": 538.8019999999999,
+  "input_chars": 16693,
+  "source_sha256": "b1057a5d80655efbf95de509655582fa4325eb31336f720d01ead0b4d604629f",
+  "note": "Raw audio not included; hashes and clipping are metadata only. Original source text hashes reported, source metadata not independently available.",
+  "models_reused": 55,
+  "models_new": 20,
+  "previous_predictions_reproduced": 6806,
+  "predictions": 11786,
+  "scenarios": 71
+}

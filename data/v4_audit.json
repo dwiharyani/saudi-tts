@@ -1,0 +1,17 @@
+{
+  "source_sha256": "7308e8eedcb05a6f8db8249b8f49c1092c5e34374a7d459cdbceba9bdf3a0a37",
+  "old_models_reused": 35,
+  "new_models_trained": 20,
+  "old_predictions_reproduced": 3154,
+  "total_predictions": 6806,
+  "scenarios": 41,
+  "folds": 5,
+  "targets": 166,
+  "target_and_checksum_overlap": 0,
+  "limitations": [
+    "No verified speaker/transcript groups",
+    "Synthetic target labels are not human-verified",
+    "Fixed OOF paired bootstrap does not include retraining uncertainty",
+    "V4 selected after exploratory analysis, not independent confirmatory evaluation"
+  ]
+}

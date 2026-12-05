@@ -1,0 +1,41 @@
+a,b,rival,component,delta
+Gender_ELShared,Gender_EL,Happy,base,0.0
+Gender_ELShared,Gender_EL,Happy,margin,0.22196431457330598
+Gender_ELShared,Gender_EL,Happy,Formants,-0.14177219247364198
+Gender_ELShared,Gender_EL,Happy,Loudness / Energy,-0.053458537188522365
+Gender_ELShared,Gender_EL,Happy,MFCC,0.2079706569590728
+Gender_ELShared,Gender_EL,Happy,Pitch / F0,0.06586810680227277
+Gender_ELShared,Gender_EL,Happy,Spectral dynamics,0.006458184803078922
+Gender_ELShared,Gender_EL,Happy,Spectral shape,0.1680924369546617
+Gender_ELShared,Gender_EL,Happy,Voice quality,-0.0053413443684277515
+Gender_ELShared,Gender_EL,Happy,Voicing / Timing,-0.025852996915188078
+Gender_ELShared,Gender_EL,Sad,base,0.0
+Gender_ELShared,Gender_EL,Sad,margin,-1.2786477064495902
+Gender_ELShared,Gender_EL,Sad,Formants,-0.22981414927830773
+Gender_ELShared,Gender_EL,Sad,Loudness / Energy,-0.6121555192591707
+Gender_ELShared,Gender_EL,Sad,MFCC,-0.06880557597370496
+Gender_ELShared,Gender_EL,Sad,Pitch / F0,-0.03643110694939374
+Gender_ELShared,Gender_EL,Sad,Spectral dynamics,-0.1904394147362336
+Gender_ELShared,Gender_EL,Sad,Spectral shape,0.056535188514372677
+Gender_ELShared,Gender_EL,Sad,Voice quality,-0.15068852951172101
+Gender_ELShared,Gender_EL,Sad,Voicing / Timing,-0.04684859925543117
+Fish_NoReference,Gender_V5,Sad,base,0.0
+Fish_NoReference,Gender_V5,Sad,margin,-0.036312553261644655
+Fish_NoReference,Gender_V5,Sad,Formants,0.08979996004726659
+Fish_NoReference,Gender_V5,Sad,Loudness / Energy,-0.09776136294578021
+Fish_NoReference,Gender_V5,Sad,MFCC,-0.015375149960493821
+Fish_NoReference,Gender_V5,Sad,Pitch / F0,0.031629023713038856
+Fish_NoReference,Gender_V5,Sad,Spectral dynamics,-0.0826534894937423
+Fish_NoReference,Gender_V5,Sad,Spectral shape,-0.022148394777976053
+Fish_NoReference,Gender_V5,Sad,Voice quality,-0.03188741360274614
+Fish_NoReference,Gender_V5,Sad,Voicing / Timing,0.09208427375878851
+Gender_V5,Natural,Sad,base,0.0
+Gender_V5,Natural,Sad,margin,0.8648697762326447
+Gender_V5,Natural,Sad,Formants,0.005244998815988169
+Gender_V5,Natural,Sad,Loudness / Energy,0.41075730551597966
+Gender_V5,Natural,Sad,MFCC,0.19135050338334214
+Gender_V5,Natural,Sad,Pitch / F0,-0.011569142071071431
+Gender_V5,Natural,Sad,Spectral dynamics,0.08657807469807209
+Gender_V5,Natural,Sad,Spectral shape,0.15552030429825764
+Gender_V5,Natural,Sad,Voice quality,0.05071706053641341
+Gender_V5,Natural,Sad,Voicing / Timing,-0.02372932894433715

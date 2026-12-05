@@ -1,0 +1,49 @@
+{
+  "conditions": [
+    "Natural",
+    "Fixed_V1",
+    "Fixed_V3",
+    "Gender_V3",
+    "Fixed_V4",
+    "Gender_V4",
+    "Fixed_V5",
+    "Gender_V5",
+    "Fish_NoReference",
+    "Fixed_EL",
+    "Gender_EL",
+    "Fixed_ELShared",
+    "Gender_ELShared"
+  ],
+  "augmentation": [
+    "Natural+Fixed_V1",
+    "Natural+Fixed_V3",
+    "Natural+Gender_V3",
+    "Natural+Fixed_V4",
+    "Natural+Gender_V4",
+    "Natural+Fixed_V5",
+    "Natural+Gender_V5",
+    "Natural+Fish_NoReference",
+    "Natural+Fixed_EL",
+    "Natural+Gender_EL",
+    "Natural+Fixed_ELShared",
+    "Natural+Gender_ELShared",
+    "Natural+SharedBoth",
+    "Natural+SharedMixed1x"
+  ],
+  "models": 135,
+  "scenarios": 183,
+  "predictions": 30195,
+  "reproduced": 2145,
+  "max_probability_difference": 9.71445146547012e-17,
+  "max_shap_additivity_error": 2.4424906541753444e-15,
+  "source_sha256": {
+    "run_49518.zip": "7308e8eedcb05a6f8db8249b8f49c1092c5e34374a7d459cdbceba9bdf3a0a37",
+    "Fish_V5_Full_Evaluation.zip": "95fa1a42b9175497d7c8cfd675b36c5ce8ee164fd2e61deae5e79d742bb96a3a",
+    "Fish_NoReference_Evaluation.zip": "7084ca92c7b04a0dbff3954213251f74ddab7d41bb67c7f0c321b46e87926f48",
+    "ElevenLabs_Full_Matched_Evaluation.zip": "b1057a5d80655efbf95de509655582fa4325eb31336f720d01ead0b4d604629f",
+    "ElevenLabs_V2_Full_Shared_Evaluation.zip": "d6b0f3b8e48f98165d9cd4c1ad10757812e29fe9ade28042fe0e36aa408a5e13",
+    "Saudi_Full_Shared_Reference_Analysis.zip": "dd39fbc4fa60fa31b0be7e7b2da642df1d9314684f2bac4065e225b3ee29edf8",
+    "Saudi_Fish_NoReference_Full_Analysis.zip": "c73f9a6d027f8fe260c3deab441470000b7022be90d2173625fc935c769096bb",
+    "Saudi_Emotion_Evidence_Cream_Maroon_Animated.zip": "4c83c5e037b71f48b729de6a5cc4c3fc89bca2b466ff30c8841f301595ad1cb9"
+  }
+}
